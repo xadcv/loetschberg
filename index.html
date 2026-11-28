@@ -494,6 +494,14 @@
     .production article { border-top: 3px solid var(--coach); padding-top: 22px; }
     .production h3 { margin: 0 0 10px; font-size: 1.12rem; }
     .production p { margin: 0; color: var(--muted); }
+    .production .text-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      margin-top: 16px;
+    }
+    .text-links a { color: var(--coach); font-weight: 760; text-underline-offset: 0.2em; }
+    .text-links a:hover { color: var(--ink); }
 
     .site-footer {
       padding: 60px 20px;
@@ -525,6 +533,19 @@
       color: rgb(244 237 223 / 0.62);
       text-align: right;
     }
+    .footer-meta {
+      grid-column: 1 / -1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 26px;
+      margin: 0;
+      padding-top: 22px;
+      border-top: 1px solid rgb(244 237 223 / 0.2);
+      color: rgb(244 237 223 / 0.62);
+      font-size: 0.85rem;
+    }
+    .footer-meta a { color: rgb(244 237 223 / 0.86); text-underline-offset: 0.2em; }
+    .footer-meta a:hover { color: var(--gold); }
 
     @media (max-width: 900px) {
       :root { --page: min(100% - 28px, 720px); }
@@ -573,6 +594,7 @@
       .footer-inner { display: block; }
       .footer-word { font-size: 2.55rem; }
       .footer-note { margin-top: 28px; text-align: left; }
+      .footer-meta { margin-top: 28px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -591,6 +613,8 @@
         <a href="#axes" data-i18n="nav.axes">Axes</a>
         <a href="#alphabet" data-i18n="nav.alphabet">Alphabet</a>
         <a href="#downloads" data-i18n="nav.downloads">Downloads</a>
+        <a href="#licence" data-i18n="nav.licence">Licence</a>
+        <a href="https://github.com/xadcv/loetschberg" target="_blank" rel="noreferrer">GitHub</a>
       </nav>
       <div class="language">
         <label for="language-select" data-i18n="language.label">Language</label>
@@ -826,12 +850,45 @@
         </article>
       </div>
     </section>
+
+    <section class="section" id="licence" aria-labelledby="licence-title">
+      <div class="section-head">
+        <div>
+          <span class="section-number">08</span>
+          <h2 id="licence-title" data-i18n="licence.title">Free to use and change</h2>
+        </div>
+        <p class="section-intro" data-i18n="licence.intro">Lötschberg is released under the SIL Open Font License 1.1. The same licence covers the font files, their sources, and the generator.</p>
+      </div>
+      <div class="production">
+        <article>
+          <h3 data-i18n="licence.useTitle">What you can do</h3>
+          <p data-i18n="licence.useCopy">Use the fonts in personal and commercial work. Embed them in documents, apps, and websites. Modify them and share your version.</p>
+        </article>
+        <article>
+          <h3 data-i18n="licence.termsTitle">What the licence asks</h3>
+          <p data-i18n="licence.termsCopy">Keep the copyright notice and the licence with every copy. Release modified versions under the same licence. Do not sell the fonts on their own.</p>
+        </article>
+        <article>
+          <h3 data-i18n="licence.sourceTitle">Where the source is</h3>
+          <p data-i18n="licence.sourceCopy">The generator, tests, font sources, and release files are on GitHub.</p>
+          <p class="text-links">
+            <a href="https://github.com/xadcv/loetschberg" target="_blank" rel="noreferrer" data-i18n="licence.repoLink">Open the repository</a>
+            <a href="https://github.com/xadcv/loetschberg/blob/master/LICENSE" target="_blank" rel="noreferrer" data-i18n="licence.textLink">Read the licence</a>
+          </p>
+        </article>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer" id="footer">
     <div class="footer-inner">
       <p class="footer-word typeface axis-target feature-ext">LÖTSCHBERG</p>
       <p class="footer-note" data-i18n="footer.note">Drawn from railway lettering. Built for continuous change.</p>
+      <p class="footer-meta">
+        <span>© 2026 ADCV</span>
+        <a href="https://github.com/xadcv/loetschberg/blob/master/LICENSE" target="_blank" rel="noreferrer">SIL Open Font License 1.1</a>
+        <a href="https://github.com/xadcv/loetschberg" target="_blank" rel="noreferrer">GitHub</a>
+      </p>
     </div>
   </footer>
 
@@ -848,6 +905,7 @@
           "nav.axes": "Achse",
           "nav.alphabet": "Alphabet",
           "nav.downloads": "Abelade",
+          "nav.licence": "Lizenz",
           "language.label": "Sproch",
           "language.aria": "Sproch uswähle",
           "language.english": "English",
@@ -923,6 +981,16 @@
           "production.formsCopy": "ss01 wählt Handdrawn. ss02 wählt Extruded i de Farbschrift. Jede Schalter funktioniert au elei.",
           "production.localTitle": "E separate lokale Umriss",
           "production.localCopy": "D Regular-TTF vereint überlappendi Teil a jedem Master. D sichtbari Geometrie und d Vorbreitene passed wiiterhin zur Webschrift.",
+          "licence.title": "Frei zum Bruuche und Verändere",
+          "licence.intro": "Lötschberg isch under de SIL Open Font License 1.1 veröffentlicht. Die gliich Lizenz gilt für d Schriftdateie, iri Quelle und de Generator.",
+          "licence.useTitle": "Was du derfsch",
+          "licence.useCopy": "D Schrifte privat und kommerziell bruuche. Si i Dokumänt, Apps und Websiite iibette. Si verändere und dini Version wiitergäh.",
+          "licence.termsTitle": "Was d Lizenz verlangt",
+          "licence.termsCopy": "Jedi Kopie bhaltet de Copyright-Hiiwiis und d Lizenz. Veränderti Versione bliibed under de gliiche Lizenz. D Schrifte elei werded nöd verchauft.",
+          "licence.sourceTitle": "Wo de Quellcode isch",
+          "licence.sourceCopy": "Generator, Tests, Schriftquelle und Release-Dateie sind uf GitHub.",
+          "licence.repoLink": "Repository ufmache",
+          "licence.textLink": "Lizenz läse",
           "footer.note": "Nach Lokomotiv-Beschriftige zeichnet. Für stufelosi Veränderig baut."
         }
       };

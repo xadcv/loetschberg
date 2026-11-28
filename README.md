@@ -75,9 +75,19 @@ Every glyph was checked at all twelve sources, in both families and with the ext
 - Extrusion walls follow each junction as it moves. No wall is missing or wound against its neighbour at any source.
 - Lowercase accents clear their letters, dots keep pace with the stem, and the `@` tail joins its spiral.
 
-### License
+### Source and licence
 
-Lötschberg is released under the [SIL Open Font License 1.1](LICENSE). You may use it in personal and commercial work, modify it, and redistribute it under the license terms.
+The generator, tests, font sources, and release files are at [github.com/xadcv/loetschberg](https://github.com/xadcv/loetschberg). The live specimen is at [xadcv.github.io/loetschberg](https://xadcv.github.io/loetschberg/).
+
+Lötschberg is released under the [SIL Open Font License 1.1](LICENSE). Copyright © 2026 ADCV.
+
+- You may use the fonts in personal and commercial work, embed them in documents, apps, and websites, and bundle them with software.
+- You may modify the fonts and redistribute the result.
+- Every copy must carry the copyright notice and the licence.
+- Modified versions must stay under the same licence. The fonts may not be sold on their own.
+- No Reserved Font Name is declared, so a modified version may keep the name Lötschberg.
+- The licence also covers the generator, the build scripts, and the UFO sources in the repository. The OFL counts them as part of the Font Software.
+- Documents and artwork made with the fonts are not bound by the licence.
 
 ---
 
@@ -156,6 +166,16 @@ Jedes Zeiche isch a allne zwölf Masters prüeft worde, i beidne Familie und mit
 - D Extrusionswänd folged jeder Verbindig, wänn si sich verschiebt. A keim Master fählt e Wand oder hebt sich mit de Nachbarwand uf.
 - Akzänt uf Chliibuechstabe händ Abstand zum Buechstabe, Pünkt haltet mit em Stamm mit, und de Schwanz vom `@` schlüsst a d Spirale aa.
 
-### Lizenz
+### Quellcode und Lizenz
 
-Lötschberg isch under de [SIL Open Font License 1.1](LICENSE) veröffentlicht. Du derfsch si privat und kommerziell bruuche, verändere und nach de Lizenzbedingige wiiterverteile.
+De Generator, d Tests, d Schriftquelle und d Release-Dateie sind uf [github.com/xadcv/loetschberg](https://github.com/xadcv/loetschberg). S interaktive Schriftmuster isch uf [xadcv.github.io/loetschberg](https://xadcv.github.io/loetschberg/?lang=gsw-CH).
+
+Lötschberg isch under de [SIL Open Font License 1.1](LICENSE) veröffentlicht. Copyright © 2026 ADCV.
+
+- Du derfsch d Schrifte privat und kommerziell bruuche, i Dokumänt, Apps und Websiite iibette und mit Software zäme wiitergäh.
+- Du derfsch d Schrifte verändere und s Resultat wiiterverteile.
+- Jedi Kopie mues de Copyright-Hiiwiis und d Lizenz debii ha.
+- Veränderti Versione müend under de gliiche Lizenz bliibe. D Schrifte elei derf me nöd verchaufe.
+- Es isch kei Reserved Font Name iitreit. E veränderti Version derf drum de Name Lötschberg bhalte.
+- D Lizenz gilt au für de Generator, d Build-Skript und d UFO-Quelle im Repository. D OFL zellt die zur Font Software.
+- Dokumänt und Grafike, wo mit de Schrifte gmacht sind, sind a d Lizenz nöd bunde.

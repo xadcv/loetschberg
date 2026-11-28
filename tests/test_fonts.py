@@ -329,6 +329,20 @@ def test_release_package_holds_the_built_fonts() -> None:
         assert {path.name for path in fonts} | {"README.md", "VARIANTS.md", "LICENSE"} == names
         for path in fonts:
             assert archive.read(path.name) == path.read_bytes(), path.name
+        for name in ("README.md", "VARIANTS.md", "LICENSE"):
+            assert archive.read(name) == (ROOT / name).read_bytes(), name
+
+
+def test_page_and_readme_name_the_source_and_the_licence() -> None:
+    """The licence and the repository must be findable from every entry point."""
+
+    repository = "https://github.com/xadcv/loetschberg"
+    licence = (ROOT / "LICENSE").read_text(encoding="utf-8")
+    assert "SIL OPEN FONT LICENSE" in licence and "Version 1.1" in licence
+    for name in ("README.md", "index.html"):
+        text = (ROOT / name).read_text(encoding="utf-8")
+        assert repository in text, name
+        assert "SIL Open Font License 1.1" in text, name
 
 
 def test_desktop_font_table_contracts(
